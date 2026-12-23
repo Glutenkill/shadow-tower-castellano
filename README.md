@@ -6,9 +6,9 @@ Traducción al castellano de **Shadow Tower** (FromSoftware / Agetec, PlayStatio
 
 | | |
 |---|---|
-| ![Portada](portada.png) | ![Menú](menu.png) |
-| ![Zona](zona.png) | ![Equipo](equipo.png) |
-| ![Fin de partida](muerte.png) | |
+| ![Portada](capturas/portada.png) | ![Menú](capturas/menu.png) |
+| ![Zona](capturas/zona.png) | ![Equipo](capturas/equipo.png) |
+| ![Diálogo](capturas/dialogo.png) | ![Fin de partida](capturas/muerte.png) |
 
 ## Qué está traducido
 
@@ -35,16 +35,19 @@ Tu propia copia del juego, versión **USA (SLUS-00863)**, en formato BIN/CUE y s
 
 ## Cómo aplicar el parche
 
-1. Haz una copia del `.bin` original, porque el parche modifica el archivo.
-2. Abre PPF-O-Matic y elige el `.bin` como imagen y `Shadow_Tower_ES_beta1.3.ppf` como parche.
-3. Aplica el parche y carga el juego con su `.cue`.
-4. Empieza una partida nueva o usa una memory card. No cargues savestates de la versión en inglés.
+1. Descarga [`Shadow_Tower_ES_beta1.3.ppf`](parche/Shadow_Tower_ES_beta1.3.ppf).
+2. Haz una copia del `.bin` original, porque el parche modifica el archivo.
+3. Abre PPF-O-Matic y elige el `.bin` como imagen y `Shadow_Tower_ES_beta1.3.ppf` como parche.
+4. Aplica el parche y carga el juego con su `.cue`.
+5. Empieza una partida nueva o usa una memory card. No cargues savestates de la versión en inglés.
 
 ## Estado
 
 Es una beta: el juego arranca y los menús, las fichas y varios diálogos están comprobados en emulador, pero falta una partida completa de principio a fin. Si encuentras un texto cortado, descolocado o raro, abre un *issue* con una captura.
 
 ## Cambios
+
+Las versiones antiguas están en [`parche/anteriores`](parche/anteriores).
 
 - **Beta 1.3:** traducidos el menú que sale al morir, las cinco frases del vídeo final y la pantalla de carga del modo VS.
 - **Beta 1.2:** traducidos los rótulos que salen al entrar en cada mundo y zona.
