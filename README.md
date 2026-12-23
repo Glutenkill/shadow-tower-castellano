@@ -6,9 +6,9 @@ Traducción al castellano de **Shadow Tower** (FromSoftware / Agetec, PlayStatio
 
 | | |
 |---|---|
-| ![Portada](capturas/portada.png) | ![Menú](capturas/menu.png) |
-| ![Zona](capturas/zona.png) | ![Equipo](capturas/equipo.png) |
-| ![Fin de partida](capturas/muerte.png) | |
+| ![Portada](portada.png) | ![Menú](menu.png) |
+| ![Zona](zona.png) | ![Equipo](equipo.png) |
+| ![Fin de partida](muerte.png) | |
 
 ## Qué está traducido
 
@@ -60,4 +60,11 @@ Es una beta: el juego arranca y los menús, las fichas y varios diálogos están
 
 ## Aviso y condiciones de uso
 
-Traducción no oficial hecha por fans, sin ánimo de lucro y sin relación con
+Traducción no oficial hecha por fans, sin ánimo de lucro y sin relación con FromSoftware, Agetec ni Sony. Shadow Tower y todos sus contenidos pertenecen a sus respectivos dueños.
+
+Este repositorio no incluye el juego, solo el parche y algunas capturas.
+
+Sobre la traducción:
+- Puedes descargarla, usarla y compartir el parche gratis, citando a Glutenkill y enlazando a este repositorio.
+- No está permitido venderla ni distribuirla dentro de una copia del juego.
+- Si quieres modificarla o usarla como base para otra traducción, pregunta antes.
