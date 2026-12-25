@@ -2,7 +2,7 @@
 
 Traducción al castellano de **Shadow Tower** (FromSoftware / Agetec, PlayStation) sobre la versión USA.
 
-**Versión:** Beta 1.3 · **Traducción:** Glutenkill
+**Versión:** Beta 1.4 · **Traducción:** Glutenkill
 
 | | |
 |---|---|
@@ -31,13 +31,13 @@ Tu propia copia del juego, versión **USA (SLUS-00863)**, en formato BIN/CUE y s
 | Archivo | Tamaño | CRC32 | MD5 |
 |---|---|---|---|
 | BIN original | 488 105 856 bytes | `6BC061DE` | `43a13b3c105761bd11d1b700f00e778d` |
-| BIN ya parcheado | 488 105 856 bytes | `29AF0AD9` | `fb2e1201bb4dba1c1cb684d9b5263d2e` |
+| BIN ya parcheado | 488 105 856 bytes | `6DABBFE6` | `ee197f2d03ed8e0c101e6bb2370da37b` |
 
 ## Cómo aplicar el parche
 
-1. Descarga [`Shadow_Tower_ES_beta1.3.ppf`](parche/Shadow_Tower_ES_beta1.3.ppf).
+1. Descarga [`Shadow_Tower_ES_beta1.4.ppf`](parche/Shadow_Tower_ES_beta1.4.ppf).
 2. Haz una copia del `.bin` original, porque el parche modifica el archivo.
-3. Abre PPF-O-Matic y elige el `.bin` como imagen y `Shadow_Tower_ES_beta1.3.ppf` como parche.
+3. Abre PPF-O-Matic y elige el `.bin` como imagen y `Shadow_Tower_ES_beta1.4.ppf` como parche.
 4. Aplica el parche y carga el juego con su `.cue`.
 5. Empieza una partida nueva o usa una memory card. No cargues savestates de la versión en inglés.
 
@@ -49,6 +49,7 @@ Es una beta: el juego arranca y los menús, las fichas y varios diálogos están
 
 Las versiones antiguas están en [`parche/anteriores`](parche/anteriores).
 
+- **Beta 1.4:** corregidos los botones de la pantalla de memory card del modo VS, que salían cortados (ahora CARGAR / GUARDAR).
 - **Beta 1.3:** traducidos el menú que sale al morir, las cinco frases del vídeo final y la pantalla de carga del modo VS.
 - **Beta 1.2:** traducidos los rótulos que salen al entrar en cada mundo y zona.
 - **Beta 1.1:** la firma de la portada se ha movido bajo el título, porque quedaba pegada al borde inferior y podía salir cortada.
